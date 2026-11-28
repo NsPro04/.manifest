@@ -19,8 +19,8 @@ FetchContent_MakeAvailable(windows_manifests)
 Add the required manifests to your target:
 
 ```cmake
-target_sources(PocoTest PRIVATE "${windows_manifests_SOURCE_DIR}/longPathAware__true.manifest")
-target_sources(PocoTest PRIVATE "${windows_manifests_SOURCE_DIR}/supportedOS__win10.manifest")
+target_sources(your_target_name PRIVATE "${windows_manifests_SOURCE_DIR}/longPathAware__true.manifest")
+target_sources(your_target_name PRIVATE "${windows_manifests_SOURCE_DIR}/supportedOS__win10.manifest")
 ```
 
 `longPathAware__true.manifest` enables long paths.  
