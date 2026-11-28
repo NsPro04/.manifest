@@ -1,5 +1,9 @@
-Just a C++ application manifest.  
-Options:   
-Requested execution level ([requestedExecutionLevel](https://learn.microsoft.com/en-us/windows/win32/sbscs/application-manifests#trustinfo)) = "asInvoker"  
-Long paths ([longPathAware](https://learn.microsoft.com/en-us/windows/win32/sbscs/application-manifests#longPathAware)) = true  
-[supportedOS](https://learn.microsoft.com/en-us/windows/win32/sbscs/application-manifests#supportedOS) = Win 10, Win 11, WinServer 2016, WinServer 2019, WinServer 2022
+﻿Windows application manifests. Add the required manifests to a target with CMake:
+
+```cmake
+target_sources(your_target_name PRIVATE longPathAware__true.manifest)
+target_sources(your_target_name PRIVATE supportedOS__win10.manifest)
+```
+
+`longPathAware__true.manifest` enables long paths;  
+`supportedOS__win10.manifest` declares support for Windows 10 and newer compatible Windows versions.
